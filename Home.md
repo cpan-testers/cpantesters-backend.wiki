@@ -8,6 +8,7 @@ The legacy backend is currently being developed from [the old/ directory in the 
 * [[Uploads]] - Keep track of uploads to CPAN in a MySQL table
 * [[Release]] - Roll up test report details into per-release summaries
 * [[Stats]] - Generate statistics about the CPAN Testers reports
+* [[Mailer]] - E-mail reports according to the user's preferences
 
 ## New Backend
 
